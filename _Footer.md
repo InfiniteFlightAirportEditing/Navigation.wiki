@@ -1,0 +1,1 @@
+If you don't understand something or require assistance, feel free to ask in Slack. We'd be glad to help! :)
