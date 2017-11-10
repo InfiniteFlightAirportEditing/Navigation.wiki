@@ -1,3 +1,9 @@
+Adding Fixes has become easier. Instead of using text editors, .json files and Travis, we've moved to a website-based solution. Join us via contact@airportediting.com and add fixes via navigation.airportediting.com! Always search if the fix you want to add is already added to avoid duplicate entries.
+
+
+***
+
+
 Required programs for this tutorial:
 * text/code editor like Notepad++ or Brackets (used in this tutorial)
 * GitHub Desktop
