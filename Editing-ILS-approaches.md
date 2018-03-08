@@ -1,9 +1,3 @@
-### Editing ILS data has become way easier. Instead of using text editors, .json files and Travis, we've moved to a website-based solution. Join us via contact@airportediting.com and edit ILSs via navigation.airportediting.com!
-
-
-***
-
-
 Required programs for this tutorial:
 * WED
 * text/code editor like Notepad++ or Brackets (used in this tutorial)
