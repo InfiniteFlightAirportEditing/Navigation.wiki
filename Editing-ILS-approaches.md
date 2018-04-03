@@ -23,7 +23,7 @@ If your program supports working in split-view, do so.
 ![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/2/4/241408790d883ac477548b10b1de9d9983c51c6e.png)
 
 Search for the airport’s ICAO (use command/ctrl + F). In this tutorial, I’ll be editing MMGL. 
-Multiple results will come up as there are duplicate entries. Make sure you’re editing the last one available.
+Please note there are no longer any duplicates thanks to Val's code. 
 
 Go in your standard web browser and search for ILS charts for your assigned airport. If you don’t find any, feel free to ask in Slack.
 
