@@ -4,4 +4,4 @@
 Here you will find a library of knowledge that will help you learn more about Navigational side of Infinite Flight, including everything from the basics to advanced tips and tricks! 
 
 **Not recommended for the faint-hearted!**<br>
-Please speak to [@carmichaelalonso](https://github.com/carmichaelalonso) (or) [@dushyants19](https://github.com/dushyants19) (or) [@moritzbabl](https://github.com/moritzbabl) if you're interested in contributing.
+Please speak to [@carmichaelalonso](https://github.com/carmichaelalonso) (or) [@dushyants19](https://github.com/dushyants19) (or) [@moritzbabl](https://github.com/moritzbabl) (or) [@Adrien-Z](https://github.com/Adrien-Z) (or) [@ItsW1ll](https://github.com/ItsW1ll) if you're interested in contributing.
