@@ -156,7 +156,6 @@ Once you're finished, go ahead and save the files.
 
 
 Airways: Airways.json (editing paused for now)
-
 VOR/NDB: VOR.json or NDB.json (editing paused for now)
 ***
 
