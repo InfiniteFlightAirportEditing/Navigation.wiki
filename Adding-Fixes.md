@@ -8,7 +8,7 @@ Before beginning to add missing fixes, you will need to clone the navigation fol
 
 ## Editing
 
-Before you add missing fixes to the database, make sure to [create an issue](issues/new?title=Add%20appropriate%20title%20here&body=Insert%20a%20list%20of%20missing%20fixes%20here.).
+Before you add missing fixes to the database, make sure to [create an issue](https://github.com/InfiniteFlightAirportEditing/Navigation/issues/new).
 Remember that our database uses the decimal coordinates system. If your source isn't using this system, use an online converter like [this one](http://www.latlong.net/degrees-minutes-seconds-to-decimal-degrees).
 
 Afterwards, open the _fixes.json_ file in your text/code editor. As you may have recognised, the fixes are in alphabetical order.
