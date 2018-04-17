@@ -41,8 +41,7 @@ Give the necessary permissions and it should automatically open the github app.
 
 7. Edit the files as per the data you'd like to edit.
 
-- <details>
- <summary>ILS: Glideslope.json and LOC.json</summary>
+- <details><summary>ILS: Glideslope.json and LOC.json</summary>
  ## Setup
 Before beginning to edit ILS approaches, clone the airports and navigation folder (folder's fork if you are new) anywhere on your computer. In the airports' folder, select the development branch in order to have the latest version of all airports.
 ![GitHub Desktop](https://community.infinite-flight.com/uploads/default/original/3X/e/9/e913e0114bcb04187fe76d48693a76311bdd98f4.png)
