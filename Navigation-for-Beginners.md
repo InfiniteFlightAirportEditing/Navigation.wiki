@@ -124,6 +124,8 @@ Now, go ahead and save the files.
 </details>
 
 
+***
+
 
 <details>
 <summary>Fixes: Fixes.json</summary>
@@ -153,11 +155,16 @@ Repeat these steps to add other fixes.
 Once you're finished, go ahead and save the files.
 </details>
 
+***
+
 
 
 Airways: Airways.json (editing paused for now)
-VOR/NDB: VOR.json or NDB.json (editing paused for now)
+
 ***
+
+VOR/NDB: VOR.json or NDB.json (editing paused for now)
+
 
 Today I will be adding fix [ADPOP](http://opennav.com/waypoint/IN/ADPOP) over the Arabian Sea. 
 
