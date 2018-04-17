@@ -43,6 +43,7 @@ Give the necessary permissions and it should automatically open the github app.
 
 <details>
 <summary>ILS: Glideslope.json and LOC.json</summary>
+
  ## Setup
 Before beginning to edit ILS approaches, clone the airports and navigation folder (folder's fork if you are new) anywhere on your computer. In the airports' folder, select the development branch in order to have the latest version of all airports.
 ![GitHub Desktop](https://community.infinite-flight.com/uploads/default/original/3X/e/9/e913e0114bcb04187fe76d48693a76311bdd98f4.png)
@@ -124,6 +125,7 @@ Now, go ahead and save the files.
 
 <details>
 <summary>Fixes: Fixes.json</summary>
+
 ## Editing
 
 Before you add missing fixes to the database, make sure to [create an issue](https://github.com/InfiniteFlightAirportEditing/Navigation/issues/new).
@@ -148,8 +150,8 @@ Repeat these steps to add other fixes.
 
 Once you're finished, go ahead and save the files.
 </details>
-- Airways: Airways.json (editing paused for now)
-- VOR/NDB: VOR.json or NDB.json (editing paused for now)
+Airways: Airways.json (editing paused for now)
+VOR/NDB: VOR.json or NDB.json (editing paused for now)
 
 Today I will be adding fix [ADPOP](http://opennav.com/waypoint/IN/ADPOP) over the Arabian Sea. 
 
