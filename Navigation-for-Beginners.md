@@ -37,7 +37,7 @@ Give the necessary permissions and it should automatically open the github app.
 
 6. Go to the folder where the forked copy was cloned.
 
-![](blob:https://imgur.com/2f921ee0-55ae-493d-93d9-139fdfa13b5a)
+![](https://i.imgur.com/g90TCeK.png)
 
 7. Edit the files as per the data you'd like to edit.
 
@@ -86,7 +86,7 @@ Let's wait while Travis works on this to find any errors
 
 Great Travis, just approved it!
 
-![](blob:https://imgur.com/4b9def92-8317-4d08-bc49-2d2baa4ed571)
+![](https://i.imgur.com/iOfs0dr.png)
 
 If not approved, please wait for another editor to correct and suggest changes. Go to Step 6, and make the changes. Following the same steps.
 
