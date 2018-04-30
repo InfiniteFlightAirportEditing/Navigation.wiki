@@ -1,5 +1,3 @@
-# Navigation for beginners
-
 This wiki shows you how to edit Navigation using a forked copy.
 
 ### Programs Required
