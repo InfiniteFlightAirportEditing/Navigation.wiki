@@ -37,8 +37,8 @@ Click on commit to master and hit sync. (create a Pull Request into InfiniteFlig
 In Slack, GitHub Bot will post a message with your commit SHA. Copy it and include it when closing the issue on GitHub. 
 A bot called Travis will verify your modifications based on various scripts and approve or reject it.
 
-If your build passed, congratulations! You can now go ahead and close the issue on GitHub. Don’t forget to remove your assignment and all tags.
+If your build passed, congratulations! You now need to wait for one of the navigation supervisors to merge your pull request, and they will then close the issue on GitHub. If they don't do this, simply comment on the thread _once your PR has been merged_ that you've fixed the issue, and it'll be closed.
 
-If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help in Slack.
+If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help in the #navigation channel of Slack.
 
 ![Slack](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/4/c/4c7611cf33a5b69b11ec204558940009606a49bf.png)
