@@ -9,7 +9,7 @@ Before beginning to add missing fixes, you will need to clone the navigation fol
 ## Editing
 
 Before you add missing fixes to the database, make sure to [create an issue](https://github.com/InfiniteFlightAirportEditing/Navigation/issues/new).
-Remember that our database uses the decimal coordinates system. If your source isn't using this system, use an online converter like [this one]http://www.earthpoint.us/
+Remember that our database uses the decimal coordinates system. If your source isn't using this system, use an online converter like [this one](http://www.earthpoint.us/Convert.aspx)
 
 Open the file [_Generated_Fixes.dat_](https://github.com/InfiniteFlightAirportEditing/Navigation/blob/master/from_if/Generated_Fixes.dat) inside the folder _from_if_, search for the fix (using command/ctrl + F) and make sure it isn't already there. If not, you can add it. Afterwards, open the _fixes.json_ file in your text/code editor. Copy the code snippet below and paste it in the right spot (alphabetical order) of the file.
 
