@@ -1,100 +1,108 @@
+## Setup
+
 Required programs for this tutorial:
 * WED
-* text/code editor like Notepad++ or Brackets (used in this tutorial)
+* text/code editor (In this tutorial I am using Sublime Text 3, which is a free to use program)
 * GitHub Desktop
 
-## Setup
 Before beginning to edit ILS approaches, clone the airports and navigation folder (folder's fork if you are new) anywhere on your computer. In the airports' folder, select the development branch in order to have the latest version of all airports.
-![GitHub Desktop](https://community.infinite-flight.com/uploads/default/original/3X/e/9/e913e0114bcb04187fe76d48693a76311bdd98f4.png)
 
-## Editing
-Before opening anything, make sure to click sync in the GitHub desktop app to avoid interfering with others.
 
-Open WED and create a _Navigation Editing_ folder.
-![WED](https://community.infinite-flight.com/uploads/default/original/3X/8/8/88845d047ae4784e1e48fac0f751c5fe6a0b50e9.png)
-
-Open it up and import the desired airport. Go to _view_ and change from _meters_ to _feet_.
- 
-![WED](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/e/9/e9340bee3b71c973603f0f850dfe11e295056a78.png)
+## Getting Started
 
 Open the _LOC.json_ and _Glideslope.json_ files in your text/code editor.
-If your program supports working in split-view, do so.
+It would be easier if your program supports working in split-view if not don't worry then search for the airport’s ICAO (use command/ctrl + F). In this tutorial, I’ll be editing KEVV.
+ 
+![Tutorial02](https://user-images.githubusercontent.com/16463484/78716047-33970c80-7916-11ea-9c32-d59364af2e21.png)
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/2/4/241408790d883ac477548b10b1de9d9983c51c6e.png)
+Go in your standard web browser and search for ILS charts for your assigned airport. However if you aren't able to find any recent charts then feel free to ask in Slack.
 
-Search for the airport’s ICAO (use command/ctrl + F). In this tutorial, I’ll be editing MMGL. 
-Please note there are no longer any duplicates thanks to Val's code. 
+Each runway which is ILS equipped should have a chart. On the chart, look for these three things. In the picture below these have been highlighted.
 
-Go in your standard web browser and search for ILS charts for your assigned airport. If you don’t find any, feel free to ask in Slack.
-
-Each runway which is ILS equipped should have a chart. On the chart, look for three things:
 * Identifier
 * Frequency
 * Glideslope angle
 
-![Charts](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/7/3/739d3b0f9d8c3ab5d061394422c19b3f2a5c81ca.png)
-![Charts](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/4/d/4dfcd513926b060141364ac5c488865742db8d67.png)
+![Tutorial03](https://user-images.githubusercontent.com/16463484/78716454-d3549a80-7916-11ea-96f1-4459ebd7fb72.png)
 
 Compare this data with the files. It is already correct most of the time, but if it’s not the case, correct it. While this data isn’t used in Infinite Flight yet, it may come in the future. The fields you would need to edit are “identifier”, “frequency” and “glideslope” Make sure the data is the same on both files.
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/0/d/0d84a13a9a8831a2e910172df3639465c0ca9b84.png)
+As you can see the identifier is correct along with the frequency.
 
-Repeat this process for all ILS equipped runways.
+![Tutorial04](https://user-images.githubusercontent.com/16463484/78717475-912c5880-7918-11ea-9cc2-c840d58f5e16.png)
 
-Now, come back in WED and copy the elevation of the airport. Make sure it is indicated in feet.
- 
-![WED](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/f/7/f73139bcd059bc4965d2588a7ca130b71d76660e.png)
+**The runway number will need to be changed if the airport has been edited to include the new runway numbers.** 
 
-Paste that data in all “elevation” fields of the airport in the navigation files.
+Once the Identifier, Frequency and Glideslope angle have been checked and or edited we will move on to changing the runway coordinates. 
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/9/9/99db27ead5cf05786253c365c55f7e341881239f.png)
+**Runway Coordinates**
 
-Afterwards, go back in WED and select the runway. Copy the heading. In this example, runway 10 has a heading of 114.14. To get the heading of the opposite side of the runway, simply add 180. In our example, we then get a heading of 294.14 for runway 28.
+The easiest way to do this would be to open up the airport's apt.dat data in your browser and look for the coordinates within the code. The picture below will show you where to find them.
 
-![WED](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/0/a/0a9d9133c7e5fddcc5c041a2186e9efe845fc727.png)
+![Tutorial05](https://user-images.githubusercontent.com/16463484/78718082-8c1bd900-7919-11ea-9a82-4add3cab4225.png)
 
-Switch back to your text/code editor. Paste the headings in their respective “bearing” fields as seen below.
+The coordinates then need to be copied and pasted into the correct places. (See Below)  
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/d/1/d180b7785e89c209177d26ffbfe84aefc72b0e40.png)
+![Tutorial06](https://user-images.githubusercontent.com/16463484/78718413-28de7680-791a-11ea-842e-92294683a4dc.png)
 
-Before we continue, let’s have a look at the “glideslope” field.
+Keep the airport code open as we will need it for the airport elevation. 
+
+**Elevation**
+
+The airport elevation is always located here within the code in feet. In this example the elevation is 420. 
+![Tutorial07](https://user-images.githubusercontent.com/16463484/78718842-e10c1f00-791a-11ea-8069-f24a8a2e0d9c.png)
+
+This will need to be copied into the elevation fields here. 
+
+![Tutorial08](https://user-images.githubusercontent.com/16463484/78719068-38aa8a80-791b-11ea-8336-c2300d6d9522.png)
+
+**Runway Bearing**
+
+Once that is done we will now look at the the runway bearing. This can be found by clicking on the runway and locating the properties. 
+
+![Tutorial09](https://user-images.githubusercontent.com/16463484/78719224-80311680-791b-11ea-9567-81b19c61e799.png)
+
+
+However this is only the bearing for RWY 04.
+In order to calcuate the bearing for RWY 22 I will +180 to the runway heading (38.03) to make 218.03. These will need to be inserted into the bearings in **Both** glideslope.json and loc.json. (See pic below)
+
+![Tutorial10](https://user-images.githubusercontent.com/16463484/78719711-4c0a2580-791c-11ea-8cf8-9083c3984447.png)
+
+**Glideslope**
+
+Now we move onto glideslope. In the earlier picture of the charts I highlighted where the glideslope angle was. This will be useful for this part of the tutorial.
+
+But, before we continue, let’s have a look at the “glideslope” field.
 It is composed of two different things:
 * The glideslope angle (mostly 3.00)
 * The bearing without a dot
 
-Replace the last six digits with the bearing without a dot.
+Replace the last six digits with the bearing but without a dot.
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/b/b/bb951b808b13311092428e018f187b23ee2aab9c.png)
+![Tutorial14](https://user-images.githubusercontent.com/16463484/78720995-9be9ec00-791e-11ea-920c-2bfbfeff50e6.png)
 
-Now, open up your file explorer and search for the airport’s apt.dat file. 
 
-![Finder](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/d/4/d4ebbf1a908cbd86294ee83121585c262a4d42b2.png)
+**Reception Range**
 
-Open the file in your text/file editor. At first, it might be a bit scary to see all that data. Luckily, we don’t need to inspect the whole file. 
+This doesn't need to be changed for now. But for reference in the glideslope.json it should be 10 and in the Loc.json should be 18. 
 
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/3/b/3bd6f193bcaf08be0ec81b6367ff566cf70e4f39.png)
-
-As seen above, we only need the coordinates of each runway. Replace the data of the navigation files with these from the apt.dat. Don’t forget to do that for all runways in both files (glideslope.json and LOC.json).
-Here’s how it should like now:
-
-![Brackets](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/e/e/ee88330b92d95dd3e08e64046c608049e4e1b540.png)
+## Final Bits
 
 Now, go ahead and save the files. Come back to GitHub Desktop and include a small text of your changes. If you do major changes, like removing or adding a runway, mention it there.
 Click on commit to master and hit sync. (create a Pull Request into InfiniteFlightAirportEditing/Navigation:master if you are working on a forked copy, if the changes have no errors and are accurate, we will merge it with our database)
 
 
-![GitHub Desktop](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/b/f/bf337c3765d6384aacbd3d3b9cf0c69c66167d47.png)
+In this picture it shows the changes I have made to KEVV. These should be fairly similar to your own.
 
-In Slack, GitHub Bot will post a message with your commit SHA. Copy it and include it when closing the issue on GitHub. 
+![Tutorial13](https://user-images.githubusercontent.com/16463484/78720793-38f85500-791e-11ea-9af7-44f0a0ee33ee.png)
+
+In Slack, GitHub Bot will post a message with your commit. Copy it and include it when closing the issue on GitHub. 
 A bot called Travis will verify your modifications based on various scripts and approve or reject it.
 
 If your build passed, congratulations! You can now go ahead and close the issue on GitHub. Don’t forget to remove your assignment and all tags.
 
-If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help in Slack.
+If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help in Slack in the #Navigation channel.
 
-![Slack](https://cdn-enterprise.discourse.org/infinite_flight/uploads/default/original/3X/9/3/93bc98f367e76d01a5d97a21117a7de3690db4ff.png)
-
-***
 
 ### Checklist:
 - [ ] Latest version of apt.dat from development branch
