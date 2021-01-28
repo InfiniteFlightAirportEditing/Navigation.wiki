@@ -2,7 +2,7 @@
 
 Required programs for this tutorial:
 * WED
-* text/code editor (In this tutorial I am using Sublime Text 3, which is a free to use program)
+* Text/code editor (In this tutorial I am using Sublime Text 3, which is a free to use program)
 * GitHub Desktop
 
 Before beginning to edit ILS approaches, clone the airports and navigation folder (folder's fork if you are new) anywhere on your computer. In the airports' folder, select the development branch in order to have the latest version of all airports.
@@ -15,7 +15,7 @@ It would be easier if your program supports working in split-view if not don't w
  
 ![Tutorial02](https://user-images.githubusercontent.com/16463484/78716047-33970c80-7916-11ea-9c32-d59364af2e21.png)
 
-Go in your standard web browser and search for ILS charts for your assigned airport. However if you aren't able to find any recent charts then feel free to ask in Slack.
+Go in your standard web browser and search for ILS charts for your assigned airport. However if you aren't able to find any recent charts then feel free to ask on Discord in \#navigation.
 
 Each runway which is ILS equipped should have a chart. On the chart, look for these three things. In the picture below these have been highlighted.
 
@@ -25,7 +25,7 @@ Each runway which is ILS equipped should have a chart. On the chart, look for th
 
 ![Tutorial03](https://user-images.githubusercontent.com/16463484/78716454-d3549a80-7916-11ea-96f1-4459ebd7fb72.png)
 
-Compare this data with the files. It is already correct most of the time, but if it’s not the case, correct it. While this data isn’t used in Infinite Flight yet, it may come in the future. The fields you would need to edit are “identifier”, “frequency” and “glideslope” Make sure the data is the same on both files.
+Compare this data with the files. It is already correct most of the time, but if it’s not the case, correct it. While this data isn’t used in Infinite Flight yet, it may come in the future. The fields you would need to edit are "identifier", "frequency" and "glideslope" Make sure the data is the same on both files.
 
 As you can see the identifier is correct along with the frequency.
 
@@ -64,7 +64,7 @@ Once that is done we will now look at the the runway bearing. This can be found 
 
 
 However this is only the bearing for RWY 04.
-In order to calcuate the bearing for RWY 22 I will +180 to the runway heading (38.03) to make 218.03. These will need to be inserted into the bearings in **Both** glideslope.json and loc.json. (See pic below)
+In order to calculate the bearing for RWY 22 I will +180 to the runway heading (38.03) to make 218.03. These will need to be inserted into the bearings in **Both** Glideslope.json and LOC.json. (See pic below)
 
 ![Tutorial10](https://user-images.githubusercontent.com/16463484/78719711-4c0a2580-791c-11ea-8cf8-9083c3984447.png)
 
@@ -84,24 +84,24 @@ Replace the last six digits with the bearing but without a dot.
 
 **Reception Range**
 
-This doesn't need to be changed for now. But for reference in the glideslope.json it should be 10 and in the Loc.json should be 18. 
+This doesn't need to be changed for now. But for reference in the Glideslope.json it should be 10 and in the LOC.json should be 18. 
 
 ## Final Bits
 
 Now, go ahead and save the files. Come back to GitHub Desktop and include a small text of your changes. If you do major changes, like removing or adding a runway, mention it there.
-Click on commit to master and hit sync. (create a Pull Request into InfiniteFlightAirportEditing/Navigation:master if you are working on a forked copy, if the changes have no errors and are accurate, we will merge it with our database)
+Click on commit to master and hit sync. Now, create a pull request on GitHub to suggest your changes. In the description of your Pull Request, reference the issue number like this. That way, when the pull request is merged the relevant issue(s) will be automatically closed.
 
+![](https://i.ibb.co/d4NS2Vw/Screenshot-2021-01-29-ILS-LOC-Fixes-by-Czechoslovaki-Pull-Request-1976-Infinite-Flight-Airport-Editi.png)
 
 In this picture it shows the changes I have made to KEVV. These should be fairly similar to your own.
 
 ![Tutorial13](https://user-images.githubusercontent.com/16463484/78720793-38f85500-791e-11ea-9af7-44f0a0ee33ee.png)
 
-In Slack, GitHub Bot will post a message with your commit. Copy it and include it when closing the issue on GitHub. 
-A bot called Travis will verify your modifications based on various scripts and approve or reject it.
+On Discord, GitHub will post a message with your commit. 
 
 If your build passed, congratulations! You can now go ahead and close the issue on GitHub. Don’t forget to remove your assignment and all tags.
 
-If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help in Slack in the #Navigation channel.
+If your build failed, have a look at your code again. If you don’t find the issue by yourself, ask for help on Discord in the \#navigation channel.
 
 
 ### Checklist:
@@ -110,5 +110,5 @@ If your build failed, have a look at your code again. If you don’t find the is
 - [ ] ILS frequency and identifier
 - [ ] Elevation
 - [ ] Runway heading
-- [ ] Glideslope
+- [ ] Glideslope (with runway heading appended)
 - [ ] Coordinates
